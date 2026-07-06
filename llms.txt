@@ -1,0 +1,60 @@
+# Sondajespt — Iquique
+
+> Geotechnical engineering services in Iquique, Chile.
+
+## Services
+- [Aislacion Sismica](https://iquique.sondajespt.com/aislacion-sismica/)
+- [Anclajes](https://iquique.sondajespt.com/anclajes/)
+- [Calicatas](https://iquique.sondajespt.com/calicatas/)
+- [Cbr Vial](https://iquique.sondajespt.com/cbr-vial/)
+- [Cimentaciones](https://iquique.sondajespt.com/cimentaciones/)
+- [Cimentaciones Superficiales](https://iquique.sondajespt.com/cimentaciones-superficiales/)
+- [Columnas Grava](https://iquique.sondajespt.com/columnas-grava/)
+- [Densidad Cono Arena](https://iquique.sondajespt.com/densidad-cono-arena/)
+- [Ensayo Cpt](https://iquique.sondajespt.com/ensayo-cpt/)
+- [Ensayo Triaxial](https://iquique.sondajespt.com/ensayo-triaxial/)
+- [Ensayos Proctor](https://iquique.sondajespt.com/ensayos-proctor/)
+- [Estabilidad Taludes](https://iquique.sondajespt.com/estabilidad-taludes/)
+- [Excavaciones Profundas](https://iquique.sondajespt.com/excavaciones-profundas/)
+- [Excavaciones Subterraneo](https://iquique.sondajespt.com/excavaciones-subterraneo/)
+- [Exploracion](https://iquique.sondajespt.com/exploracion/)
+- [Geofisica](https://iquique.sondajespt.com/geofisica/)
+- [Geotecnia Vial](https://iquique.sondajespt.com/geotecnia-vial/)
+- [Granulometria](https://iquique.sondajespt.com/granulometria/)
+- [Grouting](https://iquique.sondajespt.com/grouting/)
+- [Inyecciones](https://iquique.sondajespt.com/inyecciones/)
+- [Laboratorio In Situ](https://iquique.sondajespt.com/laboratorio-in-situ/)
+- [Laboratorio Lab](https://iquique.sondajespt.com/laboratorio-lab/)
+- [Licuefaccion](https://iquique.sondajespt.com/licuefaccion/)
+- [Limites Atterberg](https://iquique.sondajespt.com/limites-atterberg/)
+- [Losa De Cimentacion](https://iquique.sondajespt.com/losa-de-cimentacion/)
+- [Losas Fundacion](https://iquique.sondajespt.com/losas-fundacion/)
+- [Masw](https://iquique.sondajespt.com/masw/)
+- [Mejoramiento](https://iquique.sondajespt.com/mejoramiento/)
+- [Microzonificacion Sismica](https://iquique.sondajespt.com/microzonificacion-sismica/)
+- [Monitoreo Excavaciones](https://iquique.sondajespt.com/monitoreo-excavaciones/)
+- [Muros Contencion](https://iquique.sondajespt.com/muros-contencion/)
+- [Pavimento Flexible](https://iquique.sondajespt.com/pavimento-flexible/)
+- [Pavimento Rigido](https://iquique.sondajespt.com/pavimento-rigido/)
+- [Permeabilidad In Situ](https://iquique.sondajespt.com/permeabilidad-in-situ/)
+- [Pilotes](https://iquique.sondajespt.com/pilotes/)
+- [Placa De Carga](https://iquique.sondajespt.com/placa-de-carga/)
+- [Refraccion Sismica](https://iquique.sondajespt.com/refraccion-sismica/)
+- [Resistividad](https://iquique.sondajespt.com/resistividad/)
+- [Resistividad Electrica Sev](https://iquique.sondajespt.com/resistividad-electrica-sev/)
+- [Sismica](https://iquique.sondajespt.com/sismica/)
+- [Sondaje Spt](https://iquique.sondajespt.com/sondaje-spt/)
+- [Sondajes Spt](https://iquique.sondajespt.com/sondajes-spt/)
+- [Taludes](https://iquique.sondajespt.com/taludes/)
+- [Tomografia Sismica](https://iquique.sondajespt.com/tomografia-sismica/)
+- [Triaxial](https://iquique.sondajespt.com/triaxial/)
+- [Tuneles Suelo Blando](https://iquique.sondajespt.com/tuneles-suelo-blando/)
+- [Vibrocompactacion](https://iquique.sondajespt.com/vibrocompactacion/)
+- [Zapatas](https://iquique.sondajespt.com/zapatas/)
+
+## Contact
+- Website: https://iquique.sondajespt.com/
+
+## About
+This site provides geotechnical engineering services in Iquique, Chile.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
